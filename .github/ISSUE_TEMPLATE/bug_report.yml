@@ -1,0 +1,42 @@
+name: Bug report
+description: Something doesn't work or looks wrong.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: And what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open …
+        2. Tap …
+        3. See …
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Where?
+      multiple: true
+      options:
+        - iPhone / iPad
+        - Android
+        - Website
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device, OS and app version
+      placeholder: "iPhone 15, iOS 26.1, app 1.4.0"
+  - type: textarea
+    id: screens
+    attributes:
+      label: Screenshots or recording
+      description: Please hide your location and any personal details.

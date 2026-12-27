@@ -1,0 +1,27 @@
+# Scroll Ayah
+
+> Scroll Ayah is a free Quran app for iPhone and Android that shows one ayah per screen. Swipe up for the next verse, hear it recited as the words light up, keep a daily goal and memorize with spaced review. No account, no ads, no analytics.
+
+- 28 recitations, 8 of them with words that light up as they are recited
+- 13 translations in 10 languages, plus transliteration
+- Start from how you feel: short lists of ayat for feelings such as anxious, grateful or sad
+- A daily goal of 1, 3, 7 or 10 ayat
+- Memorize: ayat you keep come back for review after 1, 3, 7, 14 and 30 days
+- Share an ayah as a card or a video; home-screen widgets on iPhone and Android
+- The app is in 11 languages; everything stays on the phone and it reads offline
+
+Made by Voultrex. Contact: dev@voultrex.com
+
+## Pages
+
+- [Home](https://scrollayah.com/): what the app does and where to get it
+- [Arabic home](https://scrollayah.com/ar): the same page in Arabic
+- [Privacy policy](https://scrollayah.com/privacy): what the app and this site do with data
+- [Terms of use](https://scrollayah.com/terms)
+- [Contact](https://scrollayah.com/contact)
+- [Report a problem](https://scrollayah.com/report): mistakes in an ayah, a translation or a recitation
+
+## Download
+
+- [App Store](https://apps.apple.com/app/scroll-ayah-quran-verses/id6831028068)
+- [Google Play](https://play.google.com/store/apps/details?id=com.scrollayah.app)

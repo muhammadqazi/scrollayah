@@ -1,0 +1,24 @@
+// scrollayah.com on Cloudflare Workers: the static files from `npm run build` (out/) served as assets.
+// Deploy with `npm run deploy`.
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "scrollayah",
+  "main": "worker.js",
+  "compatibility_date": "2026-09-01",
+  "assets": {
+    "directory": "./out",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page",
+    // The worker runs first only to send www to the main address; everything else is a plain file.
+    "run_worker_first": true,
+  },
+  // Routes on the zone's own proxied DNS records (scrollayah.com and www, added with the domain):
+  // the worker answers every request, so whatever those records point at is never reached.
+  "routes": [
+    { "pattern": "scrollayah.com/*", "zone_name": "scrollayah.com" },
+    { "pattern": "www.scrollayah.com/*", "zone_name": "scrollayah.com" },
+  ],
+  "workers_dev": false,
+  "preview_urls": false,
+}

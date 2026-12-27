@@ -1,0 +1,48 @@
+name: Content error
+description: A mistake in Quran text, a translation, tafsir, hadith, a reference or a prayer time.
+title: "[Content] "
+labels: ["content"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        JazakAllahu khayran. Errors in religious content are fixed first.
+        Please paste text rather than retyping Arabic, and add a screenshot if you can.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of content?
+      options:
+        - Quran text (Arabic)
+        - Translation
+        - Tafsir
+        - Hadith text, number or grading
+        - Prayer time or Qibla
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where exactly?
+      description: Surah and ayah (e.g. 2:255), hadith collection and number, or the screen and city.
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is shown, and what should it be?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Your source
+      description: The mushaf, book, edition or website that shows the correct version.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version or web page
+      description: Settings → About, or the page URL.

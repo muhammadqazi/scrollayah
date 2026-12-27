@@ -1,0 +1,24 @@
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+
+group = 'expo.modules.videocomposer'
+version = '0.1.0'
+
+android {
+  namespace "expo.modules.videocomposer"
+  defaultConfig {
+    versionCode 1
+    versionName "0.1.0"
+  }
+  lintOptions {
+    abortOnError false
+  }
+}
+
+dependencies {
+  // Turns still images and an audio clip into an MP4 (H.264 + AAC) on the phone.
+  implementation "androidx.media3:media3-transformer:1.10.1"
+  implementation "androidx.media3:media3-common:1.10.1"
+}

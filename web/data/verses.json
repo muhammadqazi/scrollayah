@@ -1,0 +1,113 @@
+{
+ "source": "Rattil Quran quran.db (built 2026-10-06T12:46:32.621Z; Quran.com API v4; KFGQPC V2 page layout; translation 19 (Pickthall))",
+ "verses": {
+  "1:1": {
+   "key": "1:1",
+   "surah": 1,
+   "ayah": 1,
+   "ar": "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ",
+   "en": "In the name of Allah, the Beneficent, the Merciful.",
+   "surahName": "Al-Fatihah",
+   "surahArabic": "الفاتحة"
+  },
+  "13:28": {
+   "key": "13:28",
+   "surah": 13,
+   "ayah": 28,
+   "ar": "ٱلَّذِينَ ءَامَنُوا۟ وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ ٱللَّهِ ۗ أَلَا بِذِكْرِ ٱللَّهِ تَطْمَئِنُّ ٱلْقُلُوبُ",
+   "en": "Who have believed and whose hearts have rest in the remembrance of Allah. Verily in the remembrance of Allah do hearts find rest!",
+   "surahName": "Ar-Ra'd",
+   "surahArabic": "الرعد"
+  },
+  "2:152": {
+   "key": "2:152",
+   "surah": 2,
+   "ayah": 152,
+   "ar": "فَٱذْكُرُونِىٓ أَذْكُرْكُمْ وَٱشْكُرُوا۟ لِى وَلَا تَكْفُرُونِ",
+   "en": "Therefore remember Me, I will remember you. Give thanks to Me, and reject not Me.",
+   "surahName": "Al-Baqarah",
+   "surahArabic": "البقرة"
+  },
+  "39:53": {
+   "key": "39:53",
+   "surah": 39,
+   "ayah": 53,
+   "ar": "۞ قُلْ يَـٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+   "en": "Say: O My slaves who have been prodigal to their own hurt! Despair not of the mercy of Allah, Who forgiveth all sins. Lo! He is the Forgiving, the Merciful.",
+   "surahName": "Az-Zumar",
+   "surahArabic": "الزمر"
+  },
+  "93:5": {
+   "key": "93:5",
+   "surah": 93,
+   "ayah": 5,
+   "ar": "وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰٓ",
+   "en": "And verily thy Lord will give unto thee so that thou wilt be content.",
+   "surahName": "Ad-Duhaa",
+   "surahArabic": "الضحى"
+  },
+  "94:5": {
+   "key": "94:5",
+   "surah": 94,
+   "ayah": 5,
+   "ar": "فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا",
+   "en": "But lo! with hardship goeth ease,",
+   "surahName": "Ash-Sharh",
+   "surahArabic": "الشرح"
+  },
+  "94:6": {
+   "key": "94:6",
+   "surah": 94,
+   "ayah": 6,
+   "ar": "إِنَّ مَعَ ٱلْعُسْرِ يُسْرًا",
+   "en": "Lo! with hardship goeth ease;",
+   "surahName": "Ash-Sharh",
+   "surahArabic": "الشرح"
+  },
+  "54:17": {
+   "key": "54:17",
+   "surah": 54,
+   "ayah": 17,
+   "ar": "وَلَقَدْ يَسَّرْنَا ٱلْقُرْءَانَ لِلذِّكْرِ فَهَلْ مِن مُّدَّكِرٍ",
+   "en": "And in truth We have made the Qur'an easy to remember; but is there any that remembereth?",
+   "surahName": "Al-Qamar",
+   "surahArabic": "القمر"
+  },
+  "14:7": {
+   "key": "14:7",
+   "surah": 14,
+   "ayah": 7,
+   "ar": "وَإِذْ تَأَذَّنَ رَبُّكُمْ لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ ۖ وَلَئِن كَفَرْتُمْ إِنَّ عَذَابِى لَشَدِيدٌ",
+   "en": "And when your Lord proclaimed: If ye give thanks, I will give you more; but if ye are thankless, lo! My punishment is dire.",
+   "surahName": "Ibrahim",
+   "surahArabic": "ابراهيم"
+  },
+  "93:3": {
+   "key": "93:3",
+   "surah": 93,
+   "ayah": 3,
+   "ar": "مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ",
+   "en": "Thy Lord hath not forsaken thee nor doth He hate thee,",
+   "surahName": "Ad-Duhaa",
+   "surahArabic": "الضحى"
+  },
+  "20:46": {
+   "key": "20:46",
+   "surah": 20,
+   "ayah": 46,
+   "ar": "قَالَ لَا تَخَافَآ ۖ إِنَّنِى مَعَكُمَآ أَسْمَعُ وَأَرَىٰ",
+   "en": "He said: Fear not. Lo! I am with you twain, Hearing and Seeing.",
+   "surahName": "Taha",
+   "surahArabic": "طه"
+  },
+  "1:6": {
+   "key": "1:6",
+   "surah": 1,
+   "ayah": 6,
+   "ar": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+   "en": "Show us the straight path,",
+   "surahName": "Al-Fatihah",
+   "surahArabic": "الفاتحة"
+  }
+ }
+}

@@ -1,0 +1,71 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files
+.env*.local
+
+# typescript
+*.tsbuildinfo
+
+example
+
+# generated native folders
+/ios
+/android
+
+# Gradle output of local modules
+modules/*/android/build/
+
+# Website build output
+web/.next/
+web/out/
+web/next-env.d.ts
+
+# Signing keys and passwords: keep out of git
+/credentials/
+/credentials.json
+*.jks
+*.keystore
+!debug.keystore
+
+# Wrangler state
+web/.wrangler/
+
+# Release builds to upload (AAB, IPA)
+/build/
+
+# Wrangler local secrets (keep the .example files)
+.dev.vars*
+!.dev.vars.example
+
+# Built from Rattil Quran's quran.db by `npm run build:content` (README: "Build the content")
+/assets/db/scrollayah.db
